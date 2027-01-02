@@ -1,0 +1,14 @@
+{
+  "name": "agent-team-plugins",
+  "description": "Claude Code plugins for working with agent teams",
+  "owner": {
+    "name": "ersoyfilinte"
+  },
+  "plugins": [
+    {
+      "name": "review-team",
+      "source": "./plugins/review-team",
+      "description": "Review a change with a correctness reviewer and a security reviewer working in parallel"
+    }
+  ]
+}

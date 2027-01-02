@@ -1,0 +1,9 @@
+{
+  "name": "review-team",
+  "version": "0.1.0",
+  "description": "Review a change with a correctness reviewer and a security reviewer working in parallel",
+  "author": {
+    "name": "ersoyfilinte"
+  },
+  "repository": "https://github.com/ersoyfilinte/agent-team-plugins"
+}
